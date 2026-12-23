@@ -1,18 +1,4 @@
-# Kickoff Turf (Sports Turf Booking Website)
 
-## How to run
-1. Copy the `turf-booking` folder into your XAMPP `htdocs` directory (`C:\xampp\htdocs\turf-booking`).
-2. Open XAMPP Control Panel and start **Apache** and **MySQL**.
-3. Open `http://localhost/phpmyadmin`, click **Import**, and choose `turf-booking.sql` (it creates the `turf-booking` database and tables).
-4. If your MySQL `root` user has a password, update `$password` in `connection.php`.
-5. Open in your browser: `http://localhost/turf-booking`
-6. Sign up, then make yourself the admin in phpMyAdmin:
-   ```sql
-   UPDATE users SET role='admin' WHERE email='your@email.com';
-   ```
-   Log out and log in again to see the **ADMIN** link.
-
-Requires PHP 8.2 or newer (`mysqli_execute_query`).
 
 ## Folder & Page Structure
 - **HTML Pages (100% HTML + CSS + JS):**
