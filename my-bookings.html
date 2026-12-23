@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookings | Kickoff Turf</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="promo">100 rupees off your first 3 bookings. Sign up and it applies automatically.</div>
+    <div class="who" id="who-bar"></div>
+    <header>
+        <div class="brand"><h1><a href="index.html">Kickoff Turf</a></h1></div>
+        <div class="tagline"><h3>Floodlit football and cricket turfs</h3><h4>Open daily, 6 am to 11 pm</h4></div>
+    </header>
+
+    <input type="checkbox" id="menu">
+    <label for="menu">&#9776; Menu</label>
+    <nav>
+        <ul id="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="turfs.html">TURFS</a></li>
+            <li><a href="book.html">BOOK NOW</a></li>
+            <li><a href="how-it-works.html">HOW IT WORKS</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="policies.html">POLICIES</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="partner.html">LIST YOUR TURF</a></li>
+            <li class="auth-guest"><a href="login.html">LOGIN</a></li>
+            <li class="auth-guest"><a href="signup.html">SIGN UP</a></li>
+        </ul>
+    </nav>
+
+    <main id="my-bookings-app">
+        <h2>My Bookings</h2>
+        <div id="my-bookings-feedback"></div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr><th>Turf</th><th>Date</th><th>Time</th><th>Sport</th><th>To pay</th><th>Action</th></tr>
+                </thead>
+                <tbody id="my-bookings-body">
+                    <tr><td colspan="6">Loading bookings...</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="note" id="cancel-note">Free cancellation closes 4 hours before the slot.</p>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="turfs.html">Turfs</a>
+            <a href="book.html">Book Now</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="faq.html">FAQ</a>
+            <a href="policies.html">Policies</a>
+            <a href="contact.html">Contact</a>
+            <a href="partner.html">List Your Turf</a>
+        </div>
+        <p>Kickoff Turf | Phone: +91 00000 00000 | Your street, your city</p>
+        <p>&copy; 2026 Kickoff Turf. All rights reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
